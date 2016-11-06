@@ -1,5 +1,7 @@
 solder headers
 
+Download Fona Library from Adafruit
+
 Sim (ting)
 
 [setup arduino connections](https://github.com/circuitFlower/Developing-For-Cellular-Networks/wiki/Hardware-Links)
