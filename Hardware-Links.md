@@ -1,4 +1,4 @@
-Software Serial
+**Software Serial**
 
 fona               arduino
 
@@ -14,7 +14,7 @@ gnd                gnd
 
 key                gnd
 
-hardware serial
+**hardware serial**
 
 fona               arduino
 
@@ -28,7 +28,7 @@ gnd                gnd
 
 key                gnd
 
-raspberry pi (hardware/uart only)
+**raspberry pi (hardware/uart only)**
 
 fona               arduino
 
