@@ -1,6 +1,9 @@
-solder 5 minutes
+solder headers
+
 Sim (ting)
+
 setup arduino connections
+
 Create an account
     device settings>add a device
     enter IMEI 
@@ -11,6 +14,9 @@ Create an account
     test call
 
 Flash set Baudrate
+
 Read Terminal
+
 Flash Fona Test
+
 Read Terminal
