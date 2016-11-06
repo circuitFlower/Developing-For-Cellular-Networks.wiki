@@ -1,3 +1,5 @@
+Two power sources, one for serial, one for power
+
 **Software Serial**
 
 fona   /            arduino
