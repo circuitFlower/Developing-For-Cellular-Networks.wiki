@@ -2,7 +2,7 @@ solder headers
 
 Sim (ting)
 
-setup arduino connections
+[setup arduino connections](https://github.com/circuitFlower/Developing-For-Cellular-Networks/wiki/Hardware-Links)
 
 Create an account
     device settings>add a device
