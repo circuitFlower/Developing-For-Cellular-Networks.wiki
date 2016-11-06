@@ -11,3 +11,5 @@ Here are links to important datasheets:
 [Lua Application Note](http://www.microchip.ua/simcom/WCDMA/APPNOTES/SIMCom%20LUA_Application_note_V0.43.pdf)
 
 [Downloads](http://simcom.ee/documents/?dir=SIM5320)
+
+[Character Conversion Chart](http://www.nthelp.com/ascii.htm)
