@@ -1,43 +1,43 @@
 **Software Serial**
 
-fona               arduino
+fona   /            arduino
 
-rx                 tx (assigned in code)
+rx         /        tx (assigned in code)
 
-tx                 rx (assigned in code)
+tx          /       rx (assigned in code)
 
-rst                rst pin (assigned in code)
+rst          /      rst pin (assigned in code)
 
-vio                3.3v or 5v
+vio           /     3.3v or 5v
 
-gnd                gnd
+gnd            /    gnd
 
-key                gnd
+key             /   gnd
 
 **hardware serial**
 
-fona               arduino
+fona        /       arduino
 
-rx                 tx 
+rx          /       tx 
 
-tx                 rx 
+tx           /      rx 
 
-vio                3.3v or 5v
+vio           /     3.3v or 5v
 
-gnd                gnd
+gnd            /    gnd
 
-key                gnd
+key             /   gnd
 
 **raspberry pi (hardware/uart only)**
 
-fona               arduino
+fona         /      arduino
 
-rx                 tx 
+rx           /      tx 
 
-tx                 rx 
+tx            /     rx 
 
-vio                3.3v or 5v
+vio            /    3.3v or 5v
 
-gnd                gnd
+gnd             /   gnd
 
-key                gnd
+key              /  gnd
