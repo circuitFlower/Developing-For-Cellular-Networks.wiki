@@ -1,3 +1,6 @@
 Raspberry Pi can't do software serial, only hardware, which is done through the UART block. You have to do a few things with the pi before this can be used. First, `sudo raspi-config` and Advanced Options, then Serial. Disable the serial communication through command line. Then, `sudo nano config.txt` and at the very bottom it should say something like `uart_enable=0` change this to `uart_enable=1`. Finally, `sudo nano cmdline.txt` and make sure there is no mention of ttyAAM0.  Reboot. After reboot, run `gpio readall`. the tx/ rx pins should say `Alt0`. If not, double check these steps.
 
 Once you've completed the pi configuration, check your Fona's baud rate. The adafruit examples change its baud rate to 4800, but it's original default is 115200. The pi's default baud rate is 115200. They need to match. So, if your Fona is still set at 4800, you can try either screen or minicom on the pi to communicate with Fona. so `screen /dev/ttyAMA0 4800`, or `sudo minicom -s` and set these settings in the serial port options. 
+
+Other important notes:
+Raspberry Pi pins are 3.3v, don't send 5v to them, you could damage your pi. 
